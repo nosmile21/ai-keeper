@@ -1,0 +1,6 @@
+cat > requirements.txt <<'EOF'
+gradio
+requests
+pypdf
+chromadb
+EOF

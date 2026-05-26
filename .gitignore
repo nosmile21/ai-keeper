@@ -1,0 +1,36 @@
+cat > .gitignore <<'EOF'
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+
+# Virtual environments
+.venv/
+venv/
+env/
+.env
+
+# Local data
+data/files/
+data/temp_imports/
+data/chroma_db/
+data/library.jsonl
+data/vectors.jsonl
+
+# Logs
+*.log
+
+# OS / editor
+.DS_Store
+.vscode/
+.idea/
+
+# Large model/cache files
+*.bin
+*.pt
+*.pth
+*.safetensors
+*.gguf
+EOF
